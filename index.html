@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>American Professional Builders | Luxury Construction &amp; Remodeling</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@700;800&amp;family=Work+Sans:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "error": "#ba1a1a",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-tint": "#4b5c92",
+                      "surface": "#f9f9ff",
+                      "surface-container": "#e7eeff",
+                      "primary-fixed": "#dbe1ff",
+                      "on-background": "#111c2c",
+                      "outline-variant": "#c5c6d1",
+                      "concrete": "#E2E8F0",
+                      "on-surface-variant": "#45464f",
+                      "inverse-on-surface": "#ebf1ff",
+                      "on-tertiary-fixed": "#002200",
+                      "ice-blue": "#F7FAFC",
+                      "on-error-container": "#93000a",
+                      "inverse-primary": "#b4c5ff",
+                      "on-tertiary": "#ffffff",
+                      "inverse-surface": "#263142",
+                      "secondary-container": "#df2c28",
+                      "navy-deep": "#1A264D",
+                      "on-primary": "#ffffff",
+                      "slate-gray": "#718096",
+                      "primary-fixed-dim": "#b4c5ff",
+                      "primary-container": "#233568",
+                      "secondary-fixed": "#ffdad5",
+                      "surface-container-highest": "#d8e3fa",
+                      "on-surface": "#111c2c",
+                      "surface-bright": "#f9f9ff",
+                      "background": "#f9f9ff",
+                      "surface-dim": "#cfdaf1",
+                      "on-secondary": "#ffffff",
+                      "on-primary-container": "#8e9fd9",
+                      "primary": "#091f51",
+                      "outline": "#757680",
+                      "on-primary-fixed-variant": "#334478",
+                      "on-secondary-fixed": "#410002",
+                      "tertiary-fixed": "#77ff61",
+                      "secondary-fixed-dim": "#ffb4ab",
+                      "secondary": "#ba0812",
+                      "surface-container-low": "#f0f3ff",
+                      "error-container": "#ffdad6",
+                      "on-error": "#ffffff",
+                      "on-secondary-fixed-variant": "#930009",
+                      "on-primary-fixed": "#01174b",
+                      "on-tertiary-container": "#00bb01",
+                      "on-secondary-container": "#fffbff",
+                      "tertiary-container": "#004200",
+                      "on-tertiary-fixed-variant": "#005300",
+                      "tertiary": "#002900",
+                      "tertiary-fixed-dim": "#2ce521",
+                      "surface-variant": "#d8e3fa",
+                      "surface-container-high": "#dee8ff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "container-max": "1280px",
+                      "base": "8px",
+                      "section-padding-desktop": "80px",
+                      "section-padding-mobile": "40px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "body-lg": ["Work Sans"],
+                      "body-md": ["Work Sans"],
+                      "headline-lg": ["Hanken Grotesk"],
+                      "headline-md": ["Hanken Grotesk"],
+                      "label-caps": ["Work Sans"],
+                      "headline-sm": ["Hanken Grotesk"],
+                      "headline-lg-mobile": ["Hanken Grotesk"]
+              },
+              "fontSize": {
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "headline-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                      "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                      "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                      "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                      "headline-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "800"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .service-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 24px -10px rgba(9, 31, 81, 0.1);
+        }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(8px);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body-md text-on-surface selection:bg-primary-fixed-dim selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface border-b border-concrete shadow-sm">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-container-max mx-auto">
+<div class="flex items-center gap-4">
+<img alt="American Professional Builders Logo" class="h-10 md:h-12 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AP1WRLt1-L2I7NrH1uLqTP3ZvX7OL379RyZJjXeOJ7Pes5RSILhG1mDAZZ8GTpkFAAMbxm1LkPRJt6uhexSNBNi21Tih6ygtrDgdYOqJJSwBgJB4J2tFVHCdZxDWx9Ix5yRh35CIT5cujeBzcT8HPZe_rHkBiSwEAYKXbAT9RJj2_e3ZxFdxXAVpiJszzTJI0OvaDLKkA8QZ4iQ8FWcczu0GWiDJY7KIdOKqaOnrGeh5bNdntg-nyXdCcc2JRLM"/>
+</div>
+<!-- Desktop Navigation -->
+<div class="hidden md:flex items-center gap-8">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-label-caps text-label-caps" href="#">Home</a>
+<a class="text-slate-gray hover:text-primary transition-colors font-label-caps text-label-caps" href="#">Our Process</a>
+<a class="text-slate-gray hover:text-primary transition-colors font-label-caps text-label-caps" href="#">Services</a>
+<a class="text-slate-gray hover:text-primary transition-colors font-label-caps text-label-caps" href="#">Projects</a>
+<a class="text-slate-gray hover:text-primary transition-colors font-label-caps text-label-caps" href="#">Testimonials</a>
+<a class="text-slate-gray hover:text-primary transition-colors font-label-caps text-label-caps" href="#">Contact Us</a>
+</div>
+<div class="flex items-center gap-4">
+<a class="hidden lg:flex items-center gap-2 text-primary font-bold" href="tel:7472021701">
+<span class="material-symbols-outlined">call</span>
+                    747-202-1701
+                </a>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-lg font-bold hover:bg-primary-container transition-all active:scale-95 text-label-caps font-label-caps">
+                    Free Estimate
+                </button>
+</div>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[85vh] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="A high-end modern construction site during sunset with heavy machinery and structural steel beams visible against a cinematic sky. The atmosphere is professional and industrious, featuring a shallow depth of field that highlights the raw textures of concrete and metal. Warm golden light spills over the scene, emphasizing a premium corporate modern aesthetic with deep blues and crisp whites." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6CvZXTeODgnonaRSS5xRpqYryCtWAp-l_NDAvmNwEec3YFFkTZakzic9tkeUeCUW882gxfxJlDdirsATvIwXv8EF2LCeB2bYfZi8dUdD47Ml2vJLSZgakTZuVI5YZR4ixBvFsfBcg3bREaweBfdTmvgh2j4DyHoGXb4fts6N7VlUSPn-f27iIaB8D4QPwChwn_l7LglnGRm49WSiGoD86IW62EltuTTn7sAC3R6Hl3S46ZLdUCVkI4B5B-ztUskOki2PUA6go4Fs6"/>
+<div class="absolute inset-0 bg-gradient-to-r from-navy-deep/90 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-8 w-full">
+<div class="max-w-2xl text-white">
+<h1 class="font-headline-lg text-headline-lg mb-6 leading-tight">
+                        Quality Construction <br/>You Can Count On
+                    </h1>
+<p class="text-body-lg font-body-lg mb-8 text-surface-container-highest max-w-lg">
+                        Delivering superior construction services across California with 50 years of professional expertise and craftsmanship.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-tertiary-fixed-dim text-primary font-bold px-8 py-4 rounded-lg hover:scale-105 transition-transform text-label-caps font-label-caps">
+                            Free On-site Inspection
+                        </button>
+<a class="border-2 border-white/30 backdrop-blur-sm px-8 py-4 rounded-lg flex items-center justify-center gap-3 font-bold hover:bg-white/10 transition-colors text-label-caps font-label-caps" href="tel:7472021701">
+<span class="material-symbols-outlined">call</span>
+                            747-202-1701
+                        </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Trust Bar -->
+<section class="bg-white border-b border-concrete py-8">
+<div class="max-w-container-max mx-auto px-8 flex flex-wrap justify-center md:justify-between items-center gap-8">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-3xl">verified</span>
+<span class="font-bold text-primary font-label-caps text-label-caps">Licensed, Bonded, and Insured</span>
+</div>
+<div class="h-8 w-px bg-concrete hidden md:block"></div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-3xl">history</span>
+<span class="font-bold text-primary font-label-caps text-label-caps">50+ Years of Excellence</span>
+</div>
+<div class="h-8 w-px bg-concrete hidden md:block"></div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-3xl">location_on</span>
+<span class="font-bold text-primary font-label-caps text-label-caps">Serving Van Nuys &amp; Simi Valley</span>
+</div>
+</div>
+</section>
+<!-- Support Hispanic-Owned Businesses -->
+<section class="py-section-padding-desktop bg-ice-blue">
+<div class="max-w-container-max mx-auto px-8">
+<div class="grid md:grid-cols-2 gap-12 items-center">
+<div class="relative group">
+<div class="absolute -inset-4 bg-primary/5 rounded-xl group-hover:bg-primary/10 transition-colors"></div>
+<img class="relative rounded-xl shadow-lg w-full aspect-[4/3] object-cover" data-alt="A beautiful modern suburban home with a manicured front lawn and professional landscaping under a soft evening sky. The architecture features clean lines, large windows, and a sophisticated color palette of whites and grays, perfectly reflecting the high-end residential remodeling work of a Hispanic-owned business. The lighting is warm and welcoming, highlighting the craftsmanship and attention to detail." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDapmIgSkT8zBIYPCyCJbnmbq5enU6CIh4Tx2x_XauROyKTzKyeeZdl2VWk6cfmg-8i-6j5w5s_h9SbJvdwuP7ySwjgt2cAJbGD5_xhuWyY8UzeZuKhUx_gySJaAjOM-ltHsdjLx_nYcG8r7yITqb-6okH55RTYO6cxg-5_tUFi6YRltt4GAr1Ycb6_P9u57IrYzpeUM-VbXT3QpBlZvRX-1Y84SjiDQWDfgNOg768Elr2ZPvNbrLOl2az6Yf9Sf31Ygx6Wp5Ss65t7"/>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-md text-primary mb-6">Support Hispanic-Owned Businesses</h2>
+<p class="text-body-lg font-body-lg text-slate-gray mb-4 italic">Servicios Completos de Remodelacion de Viviendas de la A a la Z</p>
+<p class="text-body-md font-body-md text-on-surface-variant mb-8 leading-relaxed">
+                            Transforme su propiedad con soluciones de remodelacion diseñadas para adaptarse a su vision y estilo de vida. En American Professional Builders, creemos que cada hogar debe reflejar las necesidades y el estilo unicos de sus propietarios.
+                        </p>
+<a class="inline-flex items-center gap-3 bg-navy-deep text-white px-8 py-4 rounded-lg font-bold hover:bg-primary transition-all" href="tel:7472021701">
+<span class="material-symbols-outlined">translate</span>
+                            Hablamos Español 747-202-1701
+                        </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Grid -->
+<section class="py-section-padding-desktop bg-surface">
+<div class="max-w-container-max mx-auto px-8">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Beautiful Construction Is What We Do</h2>
+<p class="text-body-lg font-body-lg text-slate-gray max-w-3xl mx-auto">
+                        From custom home designs to office building construction, our expert team delivers precision in every square foot.
+                    </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Service Item 1 -->
+<div class="service-card bg-white p-6 rounded-xl border border-concrete transition-all">
+<div class="w-12 h-12 bg-ice-blue rounded-lg flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-primary">kitchen</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Kitchen Remodeling</h3>
+<p class="text-on-surface-variant text-body-md font-body-md">Gourmet upgrades and efficient layouts tailored to your culinary needs.</p>
+</div>
+<!-- Service Item 2 -->
+<div class="service-card bg-white p-6 rounded-xl border border-concrete transition-all">
+<div class="w-12 h-12 bg-ice-blue rounded-lg flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-primary">bathtub</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Bath Remodeling</h3>
+<p class="text-on-surface-variant text-body-md font-body-md">Spa-like transformations with premium fixtures and custom tile work.</p>
+</div>
+<!-- Service Item 3 -->
+<div class="service-card bg-white p-6 rounded-xl border border-concrete transition-all">
+<div class="w-12 h-12 bg-ice-blue rounded-lg flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-primary">home_work</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">ADU Construction</h3>
+<p class="text-on-surface-variant text-body-md font-body-md">Complete Accessory Dwelling Units to maximize your property's value.</p>
+</div>
+<!-- Service Item 4 -->
+<div class="service-card bg-white p-6 rounded-xl border border-concrete transition-all">
+<div class="w-12 h-12 bg-ice-blue rounded-lg flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-primary">bolt</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Emergency Repairs</h3>
+<p class="text-on-surface-variant text-body-md font-body-md">24/7 rapid response for critical structural or utility failures.</p>
+</div>
+</div>
+<div class="mt-12 flex justify-center">
+<div class="flex flex-wrap justify-center gap-3">
+<span class="px-4 py-2 bg-white border border-concrete rounded-full text-label-caps font-label-caps text-slate-gray">Flooring</span>
+<span class="px-4 py-2 bg-white border border-concrete rounded-full text-label-caps font-label-caps text-slate-gray">Drywall</span>
+<span class="px-4 py-2 bg-white border border-concrete rounded-full text-label-caps font-label-caps text-slate-gray">Framing</span>
+<span class="px-4 py-2 bg-white border border-concrete rounded-full text-label-caps font-label-caps text-slate-gray">Roofing</span>
+<span class="px-4 py-2 bg-white border border-concrete rounded-full text-label-caps font-label-caps text-slate-gray">Plumbing</span>
+<span class="px-4 py-2 bg-white border border-concrete rounded-full text-label-caps font-label-caps text-slate-gray">Electrical</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Foundation to Roof Section -->
+<section class="py-section-padding-desktop">
+<div class="max-w-container-max mx-auto px-8">
+<div class="flex flex-col lg:flex-row gap-16 items-center">
+<div class="flex-1">
+<h2 class="font-headline-md text-headline-md text-primary mb-6">We Offer Services from the Foundation to the Roof</h2>
+<p class="text-body-lg font-body-lg text-on-surface-variant mb-8">
+                            Reimagine your workspace or home. Don't settle for a cookie-cutter design when you can have a custom-built solution that fits your exact lifestyle.
+                        </p>
+<ul class="grid grid-cols-1 sm:grid-cols-2 gap-y-4 gap-x-8">
+<li class="flex items-center gap-3 text-body-md font-body-md text-primary">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                                Kitchen remodeling
+                            </li>
+<li class="flex items-center gap-3 text-body-md font-body-md text-primary">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                                Room addition buildout
+                            </li>
+<li class="flex items-center gap-3 text-body-md font-body-md text-primary">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                                Framing installation
+                            </li>
+<li class="flex items-center gap-3 text-body-md font-body-md text-primary">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                                Custom cabinet work
+                            </li>
+<li class="flex items-center gap-3 text-body-md font-body-md text-primary">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                                Bathroom renovation
+                            </li>
+<li class="flex items-center gap-3 text-body-md font-body-md text-primary">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                                Drywall &amp; Texture
+                            </li>
+</ul>
+</div>
+<div class="flex-1 w-full">
+<div class="relative">
+<img class="rounded-2xl shadow-2xl w-full h-[500px] object-cover" data-alt="Detailed architectural framing of a luxury custom home under construction. The intricate wooden beams and joists create a complex geometric pattern against a clear blue sky, demonstrating the structural integrity and precision of the building process. The lighting is crisp and bright, highlighting the natural textures of the timber and the professional-grade construction techniques used by American Professional Builders." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPQhJjfAWU5aLyQVOiFR-2HOPlZM13TgFCau9SdNXbp_dunSH0rSLXpkWqpBxfoRbJ83MYeFqjiv7Ywjzo-GdgY46vMxf839ph98PUxQBBrSliZWmXg70AQbRn1NOP25t9nrizXpW_lSlj2JutWBEUDhjjIAFhaEigflbQHz_Po7Fq2vrA1iCGBLtR7Oc9Yip2lI0BR29nw0DGZBWUcl4K0Uwue7iwvjYVDU4BBkr2VPiRVd4C8anIPmmMXG-0jWqub1ibaoOaw0Ew"/>
+<div class="absolute -bottom-6 -left-6 glass-effect p-6 rounded-xl shadow-xl hidden md:block">
+<p class="font-headline-sm text-primary">50 Years</p>
+<p class="text-label-caps font-label-caps text-slate-gray uppercase">Building Legacy</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Promotional Banner -->
+<section class="py-12 bg-ice-blue">
+<div class="max-w-container-max mx-auto px-8">
+<div class="bg-primary-container rounded-2xl overflow-hidden relative border-4 border-tertiary-fixed-dim/20">
+<div class="absolute inset-0 opacity-10">
+
+</div>
+<div class="relative z-10 px-12 py-16 text-center text-white">
+<span class="bg-tertiary-fixed-dim text-primary px-4 py-1 rounded-full font-label-caps text-label-caps mb-6 inline-block">Special Offer</span>
+<h2 class="font-headline-lg text-headline-lg mb-4">Get a Discount!</h2>
+<div class="flex items-baseline justify-center gap-2 mb-8">
+<span class="text-7xl font-black text-tertiary-fixed-dim">15%</span>
+<span class="text-2xl font-bold uppercase tracking-widest">Off all projects</span>
+</div>
+<button class="bg-white text-primary px-10 py-4 rounded-xl font-bold text-lg hover:bg-surface-container transition-all shadow-lg active:scale-95 font-label-caps text-label-caps">
+                            Claim My Discount
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- What Sets Us Apart -->
+<section class="py-section-padding-desktop bg-surface">
+<div class="max-w-container-max mx-auto px-8">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">What Sets Us Apart?</h2>
+<p class="text-body-lg font-body-lg text-slate-gray max-w-3xl mx-auto">
+                        Over five decades of serving Van Nuys and Simi Valley has taught us that trust is built on reliability and quality.
+                    </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="text-center group">
+<div class="w-20 h-20 bg-primary/5 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1;">shield</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-3">Fully Insured</h4>
+<p class="text-on-surface-variant text-body-md font-body-md">We're fully licensed, bonded, and insured for your peace of mind.</p>
+</div>
+<div class="text-center group">
+<div class="w-20 h-20 bg-primary/5 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1;">content_paste_search</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-3">Free Inspections</h4>
+<p class="text-on-surface-variant text-body-md font-body-md">We provide detailed, free on-site inspections and transparent estimates.</p>
+</div>
+<div class="text-center group">
+<div class="w-20 h-20 bg-primary/5 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1;">loyalty</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-3">Loyalty Discounts</h4>
+<p class="text-on-surface-variant text-body-md font-body-md">Exclusive savings for first-time clients and returning partners.</p>
+</div>
+<div class="text-center group">
+<div class="w-20 h-20 bg-primary/5 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1;">medical_services</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-3">24-Hour Help</h4>
+<p class="text-on-surface-variant text-body-md font-body-md">Available round-the-clock for critical emergency structural repairs.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary text-on-primary py-16">
+<div class="max-w-container-max mx-auto px-8 grid grid-cols-1 md:grid-cols-4 gap-gutter">
+<!-- Brand Column -->
+<div class="col-span-1 md:col-span-1">
+<div class="text-headline-md font-black text-on-primary mb-6">American Professional Builders</div>
+<p class="text-on-primary-container text-body-md font-body-md mb-8">
+                    Licensed, Bonded, and Insured. 50 years of building dreams into reality.
+                </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 bg-on-primary-fixed-variant rounded-full flex items-center justify-center hover:bg-on-primary-container transition-colors" href="#">
+<span class="material-symbols-outlined text-white">face_nod</span>
+</a>
+<a class="w-10 h-10 bg-on-primary-fixed-variant rounded-full flex items-center justify-center hover:bg-on-primary-container transition-colors" href="#">
+<span class="material-symbols-outlined text-white">camera</span>
+</a>
+<a class="w-10 h-10 bg-on-primary-fixed-variant rounded-full flex items-center justify-center hover:bg-on-primary-container transition-colors" href="#">
+<span class="material-symbols-outlined text-white">play_arrow</span>
+</a>
+</div>
+</div>
+<!-- Contact Column -->
+<div>
+<h4 class="font-headline-sm text-headline-sm mb-6 text-tertiary-fixed-dim">Contact Us</h4>
+<ul class="space-y-4">
+<li class="flex items-start gap-3 text-on-primary-container font-body-md">
+<span class="material-symbols-outlined mt-1">location_on</span>
+                        13751 Victory Blvd,<br/>Van Nuys, CA 91401
+                    </li>
+<li class="flex items-center gap-3 text-on-primary-container font-body-md">
+<span class="material-symbols-outlined">call</span>
+                        747-202-1701
+                    </li>
+<li class="flex items-center gap-3 text-on-primary-container font-body-md">
+<span class="material-symbols-outlined">mail</span>
+                        receptionist@apb.com
+                    </li>
+</ul>
+</div>
+<!-- Hours Column -->
+<div>
+<h4 class="font-headline-sm text-headline-sm mb-6 text-tertiary-fixed-dim">Business Hours</h4>
+<ul class="space-y-2 text-on-primary-container font-body-md">
+<li class="flex justify-between"><span>Mon - Fri</span><span>8:00am - 5:00pm</span></li>
+<li class="flex justify-between"><span>Saturday</span><span>6:00am - 12:00pm</span></li>
+<li class="flex justify-between"><span>Sunday</span><span>Closed</span></li>
+<li class="mt-4 pt-4 border-t border-white/10 italic text-white">24-hour Emergency Services Available</li>
+</ul>
+</div>
+<!-- Legal/Quick Links -->
+<div>
+<h4 class="font-headline-sm text-headline-sm mb-6 text-tertiary-fixed-dim">Quick Links</h4>
+<ul class="space-y-4 font-label-caps text-label-caps">
+<li><a class="text-on-primary-container hover:text-white transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="text-on-primary-container hover:text-white transition-colors" href="#">Terms of Service</a></li>
+<li><a class="text-on-primary-container hover:text-white transition-colors" href="#">Our Process</a></li>
+<li><a class="text-on-primary-container hover:text-white transition-colors" href="#">Project Gallery</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-8 mt-16 pt-8 border-t border-white/10 text-center">
+<p class="text-on-primary-container text-label-caps font-label-caps">
+                © 2024 American Professional Builders. Licensed, Bonded, and Insured. All Rights Reserved.
+            </p>
+</div>
+</footer>
+<script>
+        // Micro-interactions and scroll effects
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-md');
+                nav.classList.remove('shadow-sm');
+            } else {
+                nav.classList.add('shadow-sm');
+                nav.classList.remove('shadow-md');
+            }
+        });
+
+        // Hover effect for service cards
+        document.querySelectorAll('.service-card').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                const icon = card.querySelector('.material-symbols-outlined');
+                icon.style.fontVariationSettings = "'FILL' 1";
+            });
+            card.addEventListener('mouseleave', () => {
+                const icon = card.querySelector('.material-symbols-outlined');
+                icon.style.fontVariationSettings = "'FILL' 0";
+            });
+        });
+    </script>
+</body></html>
